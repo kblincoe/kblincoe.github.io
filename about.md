@@ -11,7 +11,7 @@ description: "Prof Kelly Blincoe studies how teams create and maintain software 
      class="rounded float-sm-right ml-sm-4 mb-3 d-block mx-auto"
      width="220" style="max-width: 60%;">
      
-<p class="lead">I study how teams create and maintain software products: how developers coordinate, who gets to take part, how developers understand users’ needs, and how the process is changing in the rapidly evolving technical landscape.</p>
+<p class="lead">I study how teams create and maintain software products: how developers coordinate, who gets to take part, how teams understand users’ needs, and how the process is changing in the rapidly evolving technical landscape.</p>
  
 <p>I’m a Professor of Software Engineering in the Department of Electrical, Computer, and Software Engineering at the University of Auckland, New Zealand, and a Rutherford Discovery Fellow. I lead the <a href="https://hasel.auckland.ac.nz/" target="_blank">Human Aspects of Software Engineering Lab (HASEL)</a> and the <a href="https://engclusion.nz/" target="_blank">ENGclusion</a> research programme.</p>
 
@@ -27,7 +27,7 @@ description: "Prof Kelly Blincoe studies how teams create and maintain software 
   <li><b>Diversity and inclusion in software teams.</b> Women leave tech jobs at much higher rates than men. We’re studying what drives people away and which practices make software teams more inclusive.</li>
 </ul>
 
-<p>Our research has attracted funding from the Royal Society Te Apārangi through a Rutherford Discovery Fellowship and the Marsden Fund, the Ministry of Business, Innovation, and Employment Endeavour Fund, the National Science Challenge's Science for Technological Innovation Fund, and Google.</p>
+<p>Our research has attracted funding from the Royal Society Te Apārangi through a Rutherford Discovery Fellowship and the Marsden Fund, the Ministry of Business, Innovation and Employment Endeavour Fund, the Science for Technological Innovation National Science Challenge, and Google.</p>
  
 <p>See my <a href="/publications.html">publications</a>, <a href="/talks.html">talks</a>, and <a href="/service.html">service roles</a> for more details on my work. For student opportunities, see the <a href="/students.html">students</a> page or <a href="/contact.html">get in touch</a>.</p>
  
